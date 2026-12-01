@@ -91,16 +91,6 @@ Goal:
 
 ---
 
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DeveloperSachin279&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeveloperSachin279&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
 ---
 
 # 🔥 GitHub Streak
@@ -112,14 +102,6 @@ Goal:
 </p>
 
 ---
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DeveloperSachin279&theme=tokyo-night&hide_border=true"/>
-
-</p>
 
 ---
 
